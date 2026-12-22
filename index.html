@@ -203,6 +203,16 @@ body.con-barra{padding-bottom:120px}
 .vacio .filas{width:100%;margin-top:18px;text-align:left}
 .ejemplo{pointer-events:none}
 
+/* Tarjeta «modo Grinch», para quien no quiso pedir nada */
+.tarjeta.grinch .papel{--papel:#c9e38c;--tinta-papel:#16290d;--tinta-papel-suave:#2f4a17;--filete:rgba(38,72,20,.5);--rojo-papel:#8f1229;padding-bottom:0;overflow:visible;
+  background-image:radial-gradient(rgba(40,80,20,.16) 1px, transparent 1.3px), linear-gradient(180deg, rgba(255,255,255,.28), rgba(255,255,255,0) 45%, rgba(60,110,30,.12));
+  box-shadow:inset 0 0 0 7px var(--papel), inset 0 0 0 8px var(--filete), inset 0 0 0 10px var(--papel), inset 0 0 0 10.6px rgba(38,72,20,.3)}
+.grinch .nombre{color:#16290d}
+.grinch .estado{color:var(--rojo-papel)}
+.grinch .filete-orn span{background:#b01c34}
+.dicho{margin:-2px 0 0;font-family:var(--f-mano);font-weight:700;font-size:1.75rem;line-height:1.15;color:var(--rojo-papel);overflow-wrap:anywhere;text-wrap:balance}
+.grunon{display:block;width:calc(100% + 48px);height:auto;margin:-6px -24px 0;border-radius:0 0 7px 7px;overflow:hidden}
+
 /* Árbol */
 .zona-arbol{padding-block:40px 0}
 .arbol{display:grid;justify-items:center}
@@ -267,6 +277,7 @@ body.con-barra .aviso{bottom:calc(96px + env(safe-area-inset-bottom, 0px))}
   .datos{gap:14px}
   .dato-portada{flex-basis:100%}
   .papel{padding:28px 20px 20px}
+  .grunon{width:calc(100% + 40px);margin-inline:-20px}
 }
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{transition:none !important;animation:none !important}
@@ -277,7 +288,7 @@ body.con-barra .aviso{bottom:calc(96px + env(safe-area-inset-bottom, 0px))}
 </head>
 <body>
 <div id="app"></div>
-<script type="application/json" id="estado">{"evento":{"grupo":"","fecha":"2026-12-29","lugar":"Bodegas DCIC","monto":"20000"},"jugadores":[{"id":"j-alejo","nombre":"Alejo","ideas":"Refrigerador de insulina de tiendas chinas\nBolsa aislante para insulina en Mercado Libre: https://articulo.mercadolibre.cl/MLC-3357911064-bolsa-aislante-para-insulina-portatil-eva-3-tiras-de-hielo-_JM","talla":"","evitar":""},{"id":"j-tomas","nombre":"Tomás","ideas":"Polera blanca talla XL\nBóxer Top talla L","talla":"","evitar":""},{"id":"j-lolena","nombre":"Lolena","ideas":"Cremas para el cuerpo\nCremas de Bath & Body Works: https://www.bathandbodyworks.cl/\nLuces para bicicleta\nLuces LED recargables para bicicleta, delantera y trasera: https://www.mercadolibre.cl/foco-bicicleta-recargable-usb-luces-led-delantera-y-trasera/up/MLCU5459002737?pdp_filters=item_id%3AMLC4572412018","talla":"","evitar":""},{"id":"j-jordi","nombre":"Jordi","ideas":"Carcasa con mica antiespía para iPhone 11\nAudífonos para iPhone","talla":"","evitar":""},{"id":"j-alexis","nombre":"Alexis","ideas":"Perfume árabe","talla":"","evitar":""},{"id":"j-luis","nombre":"Luis","ideas":"Polera piqué talla XXL","talla":"","evitar":""},{"id":"j-lucas","nombre":"Lucas","ideas":"Audífonos con cable y con buen micrófono\nAudífonos JBL Tune 310 negros: https://www.falabella.com/falabella-cl/product/144977339/audifonos-jbl-tune-310-negro/144977340","talla":"","evitar":""},{"id":"j-nicolas","nombre":"Nicolás","ideas":"Sobre Heroines Edition Vol. 2 (EB05): https://www.oneupstore.cl/product/sobre-one-piece-heroines-edition-vol-2-eb05\nSobre OP18 The Dominance of God: https://www.thirdimpact.cl/product/one-piece-card-game-op18-the-dominance-of-god-booster-pack\nCalcetas Adidas Originals 3S Crew negras, pack de 3 pares, talla L: https://www.bonzer.cl/products/calceta-adidas-originals-3s-crew-s-3p345812?variant=50682133872951","talla":"","evitar":""},{"id":"j-junior","nombre":"Junior","ideas":"Reloj táctil\nAudífonos bluetooth","talla":"","evitar":""},{"id":"j-paula","nombre":"Paula","ideas":"Fijador de maquillaje\nTermo, taza o botella bonita\nSet Beauty Icons de Preunic (bruma fijadora y paleta de sombras): https://preunic.cl/products/set-beauty-icons-bruma-fijadora-paleta-de-sombras?sku=596783\nEn Mercado Libre, $9.990: https://meli.la/2SfjCVP\nBotella térmica Bubba 550 ml con bombilla (Falabella): https://www.falabella.com/falabella-cl/product/156240436/termica-bubba-essentials-de-550ml-con-sorbete/156240437\nOtra en Mercado Libre, $9.990: https://meli.la/24Ntf1u","talla":"","evitar":""},{"id":"j-kevin","nombre":"Kevin","ideas":"Polerón negro sin cierre, talla L\nPolerón hoodie Relaxed Fit: https://cl.hm.com/0970819001-552/p\nCalcetas Nike sobre el tobillo","talla":"","evitar":""},{"id":"j-paola","nombre":"Paola","ideas":"Perfume\nGardenia Orchid EDP de Zara, 2 × 30 ml: https://www.zara.com/cl/es/gardenia-orchid-edp-2-x30ml--1-0-fl--oz---p20120829.html?v1=619021902","talla":"","evitar":""},{"id":"j-piero","nombre":"Piero","ideas":"Cable para iPhone\nCable original Apple USB a Lightning, 1 m: https://www.paris.cl/cable-original-usb-a-lightning-1-m-apple-MKDYBAOHYE.html\nLimpiador líquido para lentes con paño\nKit Quick, solución limpiadora de anteojos 60 ml con paño: https://opv.cl/products/kit-solucion-limpiadora-de-anteojos-2-quick-60ml-pano-limpiador-20500004971220","talla":"","evitar":""},{"id":"j-atilio","nombre":"Atilio","ideas":"Audífonos\nAudífonos JBL Tune 110E blancos, con cable: https://www.jbl.cl/JBLT110WHTAME.html","talla":"","evitar":""},{"id":"j-andres","nombre":"Andrés","ideas":"Poleras básicas, blancas o negras, talla XL\nPerfume\nProductos de limpieza para el auto","talla":"","evitar":""},{"id":"j-thomas","nombre":"Thomas","ideas":"No quiero nada","talla":"","evitar":""}],"actualizado":"2026-12-22"}</script>
+<script type="application/json" id="estado">{"evento":{"grupo":"","fecha":"2026-12-29","lugar":"Bodegas DCIC","monto":"20000"},"jugadores":[{"id":"j-alejo","nombre":"Alejo","ideas":"Refrigerador de insulina de tiendas chinas\nBolsa aislante para insulina en Mercado Libre: https://articulo.mercadolibre.cl/MLC-3357911064-bolsa-aislante-para-insulina-portatil-eva-3-tiras-de-hielo-_JM","talla":"","evitar":""},{"id":"j-tomas","nombre":"Tomás","ideas":"Polera blanca talla XL\nBóxer Top talla L","talla":"","evitar":""},{"id":"j-lolena","nombre":"Lolena","ideas":"Cremas para el cuerpo\nCremas de Bath & Body Works: https://www.bathandbodyworks.cl/\nLuces para bicicleta\nLuces LED recargables para bicicleta, delantera y trasera: https://www.mercadolibre.cl/foco-bicicleta-recargable-usb-luces-led-delantera-y-trasera/up/MLCU5459002737?pdp_filters=item_id%3AMLC4572412018","talla":"","evitar":""},{"id":"j-jordi","nombre":"Jordi","ideas":"Carcasa con mica antiespía para iPhone 11\nAudífonos para iPhone","talla":"","evitar":""},{"id":"j-alexis","nombre":"Alexis","ideas":"Perfume árabe","talla":"","evitar":""},{"id":"j-luis","nombre":"Luis","ideas":"Polera piqué talla XXL","talla":"","evitar":""},{"id":"j-lucas","nombre":"Lucas","ideas":"Audífonos con cable y con buen micrófono\nAudífonos JBL Tune 310 negros: https://www.falabella.com/falabella-cl/product/144977339/audifonos-jbl-tune-310-negro/144977340","talla":"","evitar":""},{"id":"j-nicolas","nombre":"Nicolás","ideas":"Sobre Heroines Edition Vol. 2 (EB05): https://www.oneupstore.cl/product/sobre-one-piece-heroines-edition-vol-2-eb05\nSobre OP18 The Dominance of God: https://www.thirdimpact.cl/product/one-piece-card-game-op18-the-dominance-of-god-booster-pack\nCalcetas Adidas Originals 3S Crew negras, pack de 3 pares, talla L: https://www.bonzer.cl/products/calceta-adidas-originals-3s-crew-s-3p345812?variant=50682133872951","talla":"","evitar":""},{"id":"j-junior","nombre":"Junior","ideas":"Reloj táctil\nAudífonos bluetooth","talla":"","evitar":""},{"id":"j-paula","nombre":"Paula","ideas":"Fijador de maquillaje\nTermo, taza o botella bonita\nSet Beauty Icons de Preunic (bruma fijadora y paleta de sombras): https://preunic.cl/products/set-beauty-icons-bruma-fijadora-paleta-de-sombras?sku=596783\nEn Mercado Libre, $9.990: https://meli.la/2SfjCVP\nBotella térmica Bubba 550 ml con bombilla (Falabella): https://www.falabella.com/falabella-cl/product/156240436/termica-bubba-essentials-de-550ml-con-sorbete/156240437\nOtra en Mercado Libre, $9.990: https://meli.la/24Ntf1u","talla":"","evitar":""},{"id":"j-kevin","nombre":"Kevin","ideas":"Polerón negro sin cierre, talla L\nPolerón hoodie Relaxed Fit: https://cl.hm.com/0970819001-552/p\nCalcetas Nike sobre el tobillo","talla":"","evitar":""},{"id":"j-paola","nombre":"Paola","ideas":"Perfume\nGardenia Orchid EDP de Zara, 2 × 30 ml: https://www.zara.com/cl/es/gardenia-orchid-edp-2-x30ml--1-0-fl--oz---p20120829.html?v1=619021902","talla":"","evitar":""},{"id":"j-piero","nombre":"Piero","ideas":"Cable para iPhone\nCable original Apple USB a Lightning, 1 m: https://www.paris.cl/cable-original-usb-a-lightning-1-m-apple-MKDYBAOHYE.html\nLimpiador líquido para lentes con paño\nKit Quick, solución limpiadora de anteojos 60 ml con paño: https://opv.cl/products/kit-solucion-limpiadora-de-anteojos-2-quick-60ml-pano-limpiador-20500004971220","talla":"","evitar":""},{"id":"j-atilio","nombre":"Atilio","ideas":"Audífonos\nAudífonos JBL Tune 110E blancos, con cable: https://www.jbl.cl/JBLT110WHTAME.html","talla":"","evitar":""},{"id":"j-andres","nombre":"Andrés","ideas":"Poleras básicas, blancas o negras, talla XL\nPerfume\nProductos de limpieza para el auto","talla":"","evitar":""},{"id":"j-thomas","nombre":"Thomas","ideas":"No quiero nada","talla":"","evitar":"","estilo":"grinch"}],"actualizado":"2026-12-22"}</script>
 <script id="codigo">
 (function(){
   'use strict';
@@ -308,7 +319,7 @@ body.con-barra .aviso{bottom:calc(96px + env(safe-area-inset-bottom, 0px))}
     return {
       evento: { grupo: str(ev.grupo), fecha: str(ev.fecha), lugar: str(ev.lugar), monto: str(ev.monto) },
       jugadores: js.filter(function(j){ return j && typeof j === 'object'; }).map(function(j){
-        return { id: str(j.id) || nuevoId(), nombre: str(j.nombre), ideas: str(j.ideas), talla: str(j.talla), evitar: str(j.evitar) };
+        return { id: str(j.id) || nuevoId(), nombre: str(j.nombre), ideas: str(j.ideas), talla: str(j.talla), evitar: str(j.evitar), estilo: str(j.estilo) };
       }),
       actualizado: str(e.actualizado)
     };
@@ -415,6 +426,62 @@ body.con-barra .aviso{bottom:calc(96px + env(safe-area-inset-bottom, 0px))}
       + '<circle cx="27" cy="27" r="16" fill="none" stroke="#6a0c1d" stroke-width="1.6" opacity=".55"/><circle cx="27" cy="27" r="16" fill="none" stroke="#ef6b82" stroke-width=".8" opacity=".5" transform="translate(-.8 -.8)"/>'
       + '<polygon points="' + est.join(' ') + '" fill="#7d1022"/><polygon points="' + est.join(' ') + '" fill="none" stroke="#f07c90" stroke-width=".7" opacity=".7" transform="translate(-.6 -.6)"/></svg>';
   })();
+  /* Sello verde con un corazón chiquitito, para la tarjeta «modo Grinch». */
+  var SELLO_GRINCH = SELLO.replace(/<polygon points="[^"]*" fill="#7d1022"\/>.*<\/svg>$/, '<path d="M27 32.5c-5.6-4-6.6-6.4-6-8.4.8-2.4 4.4-2.6 6 .3 1.6-2.9 5.2-2.7 6-.3.6 2-.4 4.4-6 8.4z" fill="#c8283f"/><path d="M23 24.6c.6-.9 1.6-1 2.4-.4" stroke="#ffb3c0" stroke-width="1" stroke-linecap="round" fill="none"/></svg>')
+    .replace('url(#g-sello)', 'url(#g-sello-verde)').replace('#6a0c1d', '#23420f').replace('#ef6b82', '#b7dd6c');
+  /* Contorno peludo: mechones curvos alrededor de una elipse, entre los ángulos a0 y a1. */
+  function pelaje(cx, cy, rx, ry, a0, a1, n, largo, semilla, sesgo){
+    var R = azar(semilla), d = '', paso = (a1 - a0) / n;
+    function p(a, e){ return f(cx + (rx + e) * Math.cos(a)) + ' ' + f(cy + (ry + e) * Math.sin(a)); }
+    for (var i = 0; i < n; i++){
+      var a = a0 + paso * i, L = largo * (0.65 + R() * 0.7);
+      d += (i ? '' : 'M' + p(a, 0)) + 'Q' + p(a + paso * 0.35, L * 0.75) + ' ' + p(a + paso * (0.6 + sesgo), L) + 'Q' + p(a + paso * 0.8, L * 0.25) + ' ' + p(a + paso, 0);
+    }
+    return d;
+  }
+  /* Mechoncitos sueltos dentro del pelaje. */
+  function mechones(puntos, color, ancho){
+    return '<path d="' + puntos.map(function(m){ return 'M' + m[0] + ' ' + m[1] + 'q' + m[2] + ' ' + (m[3] * 0.35) + ' ' + (m[2] * 0.6) + ' ' + m[3]; }).join('') + '" stroke="' + color + '" stroke-width="' + ancho + '" stroke-linecap="round" fill="none"/>';
+  }
+  var GRUNON = (function(){
+    var PI = Math.PI;
+    function dedos(puntos, color){
+      return puntos.map(function(d){ return '<rect x="-7" y="-13" width="14" height="27" rx="7" fill="' + color + '" stroke="#355a12" stroke-width="2" transform="translate(' + d[0] + ' ' + d[1] + ') rotate(' + d[2] * 0.35 + ')"/>'; }).join('');
+    }
+    function ojo(x, lado){
+      return '<g transform="translate(' + x + ' 116)"><ellipse rx="23" ry="19" fill="#4f7d1f"/><ellipse cy="1" rx="19" ry="15" fill="#ffe27a"/><ellipse cy="5" rx="19" ry="11" fill="#fff1b0" opacity=".6"/>'
+        + '<circle cx="-5" cy="3" r="6.4" fill="#8f1229"/><circle cx="-5" cy="3" r="3.2" fill="#1a0a0a"/><circle cx="-7" cy="1" r="1.7" fill="#fff"/>'
+        + '<g' + (lado > 0 ? ' transform="scale(-1 1)"' : '') + '><path d="M-20.5 -8.6A23 19 0 0 1 22.9 1.5Q0 -4 -20.5 -8.6Z" fill="#6c9f2c"/>'
+        + '<path d="M-20.5 -8.6Q0 -4 22.9 1.5" stroke="#294a0f" stroke-width="2.6" fill="none" stroke-linecap="round"/></g></g>';
+    }
+    return '<svg class="grunon" viewBox="0 0 330 250" aria-hidden="true" focusable="false">'
+      /* cuerpo y brazos cruzados */
+      + '<path d="' + pelaje(165, 272, 140, 88, PI, 2 * PI, 26, 13, 5, 0) + 'Z" fill="url(#g-pelo-hondo)"/>'
+      /* cabeza */
+      + '<path d="' + pelaje(165, 134, 80, 74, 0, 2 * PI, 40, 15, 11, 0.05) + 'Z" fill="url(#g-pelo)"/>'
+      + mechones([[96, 150, -6, 13], [104, 170, -5, 13], [232, 152, 6, 13], [224, 172, 5, 13], [118, 186, -4, 11], [212, 187, 4, 11], [165, 92, 0, 9], [150, 96, -3, 8], [180, 96, 3, 8]], '#5c8c24', 2.6)
+      /* hocico, ojos y nariz */
+      + '<ellipse cx="165" cy="164" rx="50" ry="30" fill="#b6db62" opacity=".75"/>'
+      + ojo(136, -1) + ojo(194, 1)
+      + '<path d="M106 98Q128 92 158 112Q150 116 142 112Q124 103 104 110Q98 104 106 98Z" fill="#294a0f"/><path d="M224 98Q202 92 172 112Q180 116 188 112Q206 103 226 110Q232 104 224 98Z" fill="#294a0f"/>'
+      + '<path d="M153 141Q165 132 177 141Q179 150 165 152Q151 150 153 141Z" fill="#3a6114"/><ellipse cx="161" cy="141" rx="4" ry="2" fill="#a9cf5a" opacity=".7"/>'
+      /* boca: media sonrisa torcida */
+      + '<path d="M124 178Q146 166 166 172Q190 178 212 158" stroke="#27450e" stroke-width="4.4" fill="none" stroke-linecap="round"/><path d="M206 153Q215 154 217 163" stroke="#27450e" stroke-width="3.6" fill="none" stroke-linecap="round"/><path d="M119 173Q121 180 128 182" stroke="#27450e" stroke-width="3.2" fill="none" stroke-linecap="round"/>'
+      + '<path d="M150 184Q164 180 178 184" stroke="#5c8c24" stroke-width="2.6" fill="none" stroke-linecap="round"/>'
+      /* gorro */
+      + '<path d="M92 82C104 34 150 6 196 12C244 18 276 46 284 84C262 62 244 58 232 62L240 84Z" fill="url(#g-gorro)"/>'
+      + '<path d="M196 12C244 18 276 46 284 84C262 62 244 58 232 62C226 44 214 26 196 12Z" fill="#7a0e22" opacity=".45"/><path d="M118 62C130 40 150 26 172 22" stroke="#ff8b9b" stroke-width="4" stroke-linecap="round" fill="none" opacity=".55"/>'
+      + '<circle cx="285" cy="92" r="15" fill="#e9eef4"/><circle cx="281" cy="88" r="11" fill="#fff"/>'
+      + '<rect x="82" y="70" width="166" height="27" rx="13.5" fill="#dfe6ee"/><rect x="82" y="68" width="166" height="22" rx="11" fill="#fff"/>'
+      /* brazos cruzados: el de atrás asoma los dedos a la derecha y el de adelante a la izquierda */
+      + '<path d="M44 250C50 218 74 204 100 206L222 214L222 250Z" fill="#6b9e2a"/><path d="M58 234C66 218 82 212 102 213L150 216" stroke="#94c43f" stroke-width="4" stroke-linecap="round" fill="none"/>'
+      + dedos([[222, 206, 62], [234, 208, 74], [246, 213, 88]], '#7fb238')
+      + '<path d="M286 250C280 220 258 208 232 212L118 226Q96 232 110 250Z" fill="#7fb238"/><path d="M286 250C280 220 258 208 232 212L118 226Q96 232 110 250" stroke="#355a12" stroke-width="2.6" fill="none" opacity=".65"/>'
+      + '<path d="M272 236C264 222 250 217 232 219L160 228" stroke="#b6db62" stroke-width="4" stroke-linecap="round" fill="none"/>'
+      + mechones([[70, 226, -7, 10], [84, 222, -6, 11], [258, 232, 6, 10], [242, 229, 5, 11], [200, 232, 4, 9], [176, 235, 4, 9]], '#4c7a1b', 2.4)
+      + dedos([[116, 226, -62], [104, 229, -74], [93, 235, -88]], '#8fbf3c')
+      + '</svg>';
+  })();
   var PINZA = '<svg class="pinza" viewBox="0 0 16 48" aria-hidden="true" focusable="false">'
     + '<rect x="1.5" y="0" width="6.2" height="48" rx="2.6" fill="url(#g-madera)"/><rect x="8.3" y="0" width="6.2" height="48" rx="2.6" fill="url(#g-madera)"/>'
     + '<path d="M7.9 2v44" stroke="#7b5530" stroke-width=".8" opacity=".6"/><rect x=".6" y="17" width="14.8" height="6.5" rx="2.6" fill="url(#g-resorte)"/>'
@@ -437,6 +504,10 @@ body.con-barra .aviso{bottom:calc(96px + env(safe-area-inset-bottom, 0px))}
     + COLORES.map(function(c, i){ return '<radialGradient id="luzh' + i + '"><stop offset="0" stop-color="' + c + '" stop-opacity=".85"/><stop offset=".42" stop-color="' + c + '" stop-opacity=".24"/><stop offset="1" stop-color="' + c + '" stop-opacity="0"/></radialGradient>'; }).join('')
     + '<radialGradient id="g-baya" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#ff6b7f"/><stop offset=".6" stop-color="#c8283f"/><stop offset="1" stop-color="#7a1022"/></radialGradient>'
     + '<radialGradient id="g-sello" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#e0465f"/><stop offset=".6" stop-color="#b31a35"/><stop offset="1" stop-color="#7a0e22"/></radialGradient>'
+    + '<radialGradient id="g-sello-verde" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#9ccb48"/><stop offset=".6" stop-color="#5f9125"/><stop offset="1" stop-color="#355a12"/></radialGradient>'
+    + '<radialGradient id="g-pelo" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#a5d04f"/><stop offset=".6" stop-color="#7cb034"/><stop offset="1" stop-color="#54841f"/></radialGradient>'
+    + '<linearGradient id="g-pelo-hondo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d8f25"/><stop offset="1" stop-color="#3d6614"/></linearGradient>'
+    + '<linearGradient id="g-gorro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e23a52"/><stop offset="1" stop-color="#a5152d"/></linearGradient>'
     + '<linearGradient id="g-madera" x1="0" x2="1"><stop offset="0" stop-color="#e7c28c"/><stop offset=".55" stop-color="#cf9f63"/><stop offset="1" stop-color="#a87841"/></linearGradient>'
     + '<linearGradient id="g-resorte" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e8ee"/><stop offset=".5" stop-color="#9aa5b1"/><stop offset="1" stop-color="#6c7682"/></linearGradient>'
     + '</defs></svg>';
@@ -922,13 +993,15 @@ body.con-barra .aviso{bottom:calc(96px + env(safe-area-inset-bottom, 0px))}
     var id = esc(j.id);
     var enEdicion = c.editable && c.modo === 'editar';
     if (enEdicion && c.editando === j.id) return htmlFicha(j, caida);
-    var ideas = lineas(j.ideas), ok = ideas.length > 0;
-    var h = '<article class="tarjeta" id="t-' + id + '" style="--giro:' + giro(j.id) + 'deg;--caida:' + f(caida) + 'px" tabindex="-1" aria-labelledby="n-' + id + '">' + PINZA
-      + '<div class="papel">' + ACEBO_TARJETA + (ok ? SELLO : '')
+    var ideas = lineas(j.ideas), ok = ideas.length > 0, grinch = ok && j.estilo === 'grinch';
+    var h = '<article class="tarjeta' + (grinch ? ' grinch' : '') + '" id="t-' + id + '" style="--giro:' + giro(j.id) + 'deg;--caida:' + f(caida) + 'px" tabindex="-1" aria-labelledby="n-' + id + '">' + PINZA
+      + '<div class="papel">' + ACEBO_TARJETA + (grinch ? SELLO_GRINCH : ok ? SELLO : '')
       + '<p class="para">Para</p><h4 class="nombre" id="n-' + id + '">' + esc(j.nombre || 'Sin nombre') + '</h4>'
-      + (ok ? '<p class="estado ok">' + ICONOS.listo + 'Ya pidió</p>' : '<p class="estado falta">' + ICONOS.lapiz + 'Falta preguntarle</p>')
+      + (grinch ? '<p class="estado">' + ICONOS.no + 'Modo Grinch</p>' : ok ? '<p class="estado ok">' + ICONOS.listo + 'Ya pidió</p>' : '<p class="estado falta">' + ICONOS.lapiz + 'Falta preguntarle</p>')
       + '<div class="filete-orn"><span></span></div>';
-    if (ok){
+    if (grinch){
+      h += '<p class="sub">Le preguntamos y dijo</p><p class="dicho">« ' + ideas.map(enlazar).join('<br>') + '»</p>';
+    } else if (ok){
       h += '<p class="sub">Le gustaría</p><ul class="ideas">' + ideas.map(function(t){ return '<li>' + BOLITA + '<span>' + enlazar(t) + '</span></li>'; }).join('') + '</ul>';
     } else {
       h += '<div class="renglones" aria-hidden="true"><span></span><span></span></div><p class="sin-ideas">Todavía no sabemos qué le gustaría.</p>';
@@ -947,7 +1020,7 @@ body.con-barra .aviso{bottom:calc(96px + env(safe-area-inset-bottom, 0px))}
           + '<button type="button" class="boton-sec" data-accion="quitar" data-id="' + id + '">Quitar</button></div>';
       }
     }
-    return h + '</div></article>';
+    return h + (grinch ? GRUNON : '') + '</div></article>';
   }
 
   function htmlFicha(j, caida){
@@ -1308,6 +1381,7 @@ body.con-barra .aviso{bottom:calc(96px + env(safe-area-inset-bottom, 0px))}
     var codigo = document.getElementById('codigo').textContent;
     return '<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>' + RESET + '</style></head><body>'
       + '<title>' + TITULO + '</title>'
+      + '<meta name="claude:search" content="Página navideña de amigo secreto: fecha, monto máximo y lugar del intercambio, y una tarjeta por jugador con lo que le gustaría recibir y links a tiendas. Se toca un nombre para ir a su tarjeta. Escena nevada de noche, con luces, árbol y música. También: amigo invisible, intercambio de regalos, lista de deseos.">'
       + '<meta name="claude:viewport-fit-sides" content="cover">'
       + FUENTES
       + '<style id="estilos">' + estilos + '</style>'
